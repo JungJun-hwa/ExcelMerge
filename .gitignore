@@ -1,5 +1,11 @@
 .venv/
+.venv312/
 .idea/
 __pycache__/
 *.py[cod]
 *.log
+*.bak_*
+.tmp_spreadsheet_build/
+test_data/
+outputs/
+취합폴더/
